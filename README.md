@@ -98,17 +98,6 @@ Zaizai 拥有以下9种动画状态：
 ## 📋 文件说明
 
 ### 核心文件
-
-- **pet.json** - 宠物元数据配置
-  ```json
-  {
-    "id": "zaizai",
-    "displayName": "Zaizai",
-    "description": "崽崽, a round golden cat desktop pet with big eyes and a black-tipped tail.",
-    "spritesheetPath": "spritesheet.webp"
-  }
-  ```
-
 - **spritesheet.webp** - 包含所有动画帧的单一Spritesheet图像（WebP格式，优化大小）
 
 - **frames-manifest.json** - 描述Spritesheet中每个帧的位置和时序信息
@@ -174,28 +163,3 @@ Zaizai 拥有以下9种动画状态：
 1. **查看宠物** - 打开 `qa/contact-sheet.png` 查看所有动画帧的预览
 2. **集成** - 将 `pets/zaizai/` 复制到你的项目中
 3. **加载** - 使用 `pet.json` 的配置加载宠物资源
-
-## 📦 导出和部署
-
-项目包含一个 `zaizai-petdex.zip` 压缩包，可用于：
-- 项目备份
-- 快速分发
-- 版本控制
-
-## 🎯 项目特点
-
-✨ **完整的动画库** - 9种不同的动作状态
-✨ **高质量的Spritesheet** - 优化的WebP格式
-✨ **详细的文档** - 完整的提示词和参考资料
-✨ **QA验证** - 包含审查和验证文件
-✨ **易于集成** - 标准化的pet.json配置
-
-## 📧 关于本项目
-
-这是一个完整的Codex兼容的桌面宠物项目，包含了从概念到最终资产的所有文件。
-
----
-
-**项目创建日期**: 2026年5月
-**宠物名称**: Zaizai（崽崽）
-**类型**: 桌面宠物 / 动画资产包
