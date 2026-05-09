@@ -1,0 +1,125 @@
+{
+  "ok": true,
+  "chroma_key": {
+    "hex": "#0000FF",
+    "rgb": [
+      0,
+      0,
+      255
+    ],
+    "threshold": 96.0
+  },
+  "rows": [
+    {
+      "state": "idle",
+      "frames": [
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\idle\\00.png",
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\idle\\01.png",
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\idle\\02.png",
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\idle\\03.png",
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\idle\\04.png",
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\idle\\05.png"
+      ],
+      "method": "components"
+    },
+    {
+      "state": "running-right",
+      "frames": [
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\running-right\\00.png",
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\running-right\\01.png",
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\running-right\\02.png",
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\running-right\\03.png",
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\running-right\\04.png",
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\running-right\\05.png",
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\running-right\\06.png",
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\running-right\\07.png"
+      ],
+      "method": "components"
+    },
+    {
+      "state": "running-left",
+      "frames": [
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\running-left\\00.png",
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\running-left\\01.png",
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\running-left\\02.png",
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\running-left\\03.png",
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\running-left\\04.png",
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\running-left\\05.png",
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\running-left\\06.png",
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\running-left\\07.png"
+      ],
+      "method": "components"
+    },
+    {
+      "state": "waving",
+      "frames": [
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\waving\\00.png",
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\waving\\01.png",
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\waving\\02.png",
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\waving\\03.png"
+      ],
+      "method": "components"
+    },
+    {
+      "state": "jumping",
+      "frames": [
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\jumping\\00.png",
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\jumping\\01.png",
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\jumping\\02.png",
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\jumping\\03.png",
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\jumping\\04.png"
+      ],
+      "method": "components"
+    },
+    {
+      "state": "failed",
+      "frames": [
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\failed\\00.png",
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\failed\\01.png",
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\failed\\02.png",
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\failed\\03.png",
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\failed\\04.png",
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\failed\\05.png",
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\failed\\06.png",
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\failed\\07.png"
+      ],
+      "method": "components"
+    },
+    {
+      "state": "waiting",
+      "frames": [
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\waiting\\00.png",
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\waiting\\01.png",
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\waiting\\02.png",
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\waiting\\03.png",
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\waiting\\04.png",
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\waiting\\05.png"
+      ],
+      "method": "components"
+    },
+    {
+      "state": "running",
+      "frames": [
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\running\\00.png",
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\running\\01.png",
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\running\\02.png",
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\running\\03.png",
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\running\\04.png",
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\running\\05.png"
+      ],
+      "method": "components"
+    },
+    {
+      "state": "review",
+      "frames": [
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\review\\00.png",
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\review\\01.png",
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\review\\02.png",
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\review\\03.png",
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\review\\04.png",
+        "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\frames\\review\\05.png"
+      ],
+      "method": "components"
+    }
+  ]
+}

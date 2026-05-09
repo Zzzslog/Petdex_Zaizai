@@ -1,0 +1,10 @@
+{
+  "ok": true,
+  "run_dir": "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai",
+  "spritesheet": "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\final\\spritesheet.webp",
+  "validation": "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\final\\validation.json",
+  "contact_sheet": "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\qa\\contact-sheet.png",
+  "review": "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\runs\\zaizai\\qa\\review.json",
+  "videos": null,
+  "package": "E:\\VibePlace\\\u684c\u9762\u5c0f\u5ba0\\pets\\zaizai"
+}
